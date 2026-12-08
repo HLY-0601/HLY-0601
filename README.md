@@ -8,7 +8,7 @@
 
 [![Profile Views](https://komarev.com/ghpvc/?username=HLY-0601&style=flat-square&color=FF2E88&label=Profile+Views)](https://github.com/HLY-0601)
 [![Followers](https://img.shields.io/github/followers/HLY-0601?style=flat-square&logo=github&labelColor=FCE7F3&color=FF2E88&label=FOLLOWERS)](https://github.com/HLY-0601)
-[![Repos](https://img.shields.io/badge/REPOS-5-7C3AED?style=flat-square&labelColor=EDE9FE)](https://github.com/HLY-0601?tab=repositories)
+[![Repos](https://img.shields.io/badge/REPOS-6-7C3AED?style=flat-square&labelColor=EDE9FE)](https://github.com/HLY-0601?tab=repositories)
 [![SKY](https://img.shields.io/badge/SKY-Data%20Tools-FF2E88?style=flat-square&labelColor=2B0B3F)](https://github.com/HLY-0601?tab=repositories)
 
 </div>
@@ -30,7 +30,7 @@ const profile = {
 
 | 正在做 | 长期折腾 | 想做出来 |
 | :---: | :---: | :---: |
-| 光遇规划器、数据雷达、皮肤代码库 | 解包 → 数据表 → 静态站点这条链路 | 一个自己会更新、别人也愿意用的光遇工具站 |
+| 光遇规划器、数据雷达、Sable 对话空间 | 解包 → 数据表 → 静态站点这条链路 | 一个自己会更新、别人也愿意用的光遇工具站 |
 
 ## 技术栈
 
@@ -61,7 +61,7 @@ const profile = {
 
 **Backend & Infra**
 
-![Supabase](https://img.shields.io/badge/Supabase-DCFCE7?style=for-the-badge&logo=supabase&logoColor=166534)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-DCFCE7?style=for-the-badge&logo=openai&logoColor=166534)
 ![Node.js](https://img.shields.io/badge/Node.js-D9F99D?style=for-the-badge&logo=node.js&logoColor=3F6212)
 ![SQLite](https://img.shields.io/badge/SQLite-DBEAFE?style=for-the-badge&logo=sqlite&logoColor=1E40AF)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-F3E8FF?style=for-the-badge&logo=githubpages&logoColor=5B21B6)
@@ -83,9 +83,9 @@ const profile = {
 | :--- | :--- |
 | [**shiguang-box**](https://github.com/HLY-0601/shiguang-box) | 枯昼 · 光遇粉丝站：复刻先祖 / 四季 / 衣柜图鉴 / 花费计算，加先祖树、乐谱、蜡烛计算器，纯静态托管、进度存本机 |
 | [**sky-radar**](https://github.com/HLY-0601/sky-radar) | 光遇数据雷达：直接读客户端数据表，看新物品 / 赛季 / 活动 / 版本和原始 UI 图标，APK 解包 + 静态站 |
-| [**skin-code-library**](https://github.com/HLY-0601/skin-code-library) | 超自然行动组皮肤代码库，苹果风界面 + Supabase 邮箱认证 |
+| [**sable**](https://github.com/HLY-0601/sable) | Sable · 安静的对话空间：落地页 + 基于 DeepSeek 的聊天界面 |
 | [**mnemo-sonnet-agent**](https://github.com/HLY-0601/mnemo-sonnet-agent) | 记忆驱动的自我进化模型：纯 numpy Transformer + ReAct Agent + 记忆引擎 + 自动进化闭环 |
-| [**HLY-0601.github.io**](https://github.com/HLY-0601/HLY-0601.github.io) | 香江助手菜单卡片静态页 |
+| [**HLY-0601.github.io**](https://github.com/HLY-0601/HLY-0601.github.io) | Sable 站点（用户主页版） |
 
 ## GitHub 数据
 
