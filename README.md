@@ -81,7 +81,7 @@ const profile = {
 
 | 仓库 | 在做什么 |
 | :--- | :--- |
-| [**shiguang-box**](https://github.com/HLY-0601/shiguang-box) | 枯昼 · 光遇粉丝站：复刻先祖 / 四季 / 衣柜图鉴 / 花费计算，加先祖树、乐谱、蜡烛计算器，纯静态托管、进度存本机 |
+| [**voidborn**](https://github.com/HLY-0601/voidborn) | 枯昼 · 光遇粉丝站：复刻先祖 / 四季 / 衣柜图鉴 / 花费计算，加先祖树、乐谱、蜡烛计算器，纯静态托管、进度存本机 |
 | [**sky-radar**](https://github.com/HLY-0601/sky-radar) | 光遇数据雷达：直接读客户端数据表，看新物品 / 赛季 / 活动 / 版本和原始 UI 图标，APK 解包 + 静态站 |
 | [**sable**](https://github.com/HLY-0601/sable) | Sable · 安静的对话空间：落地页 + 基于 DeepSeek 的聊天界面 |
 | [**mnemo-sonnet-agent**](https://github.com/HLY-0601/mnemo-sonnet-agent) | 记忆驱动的自我进化模型：纯 numpy Transformer + ReAct Agent + 记忆引擎 + 自动进化闭环 |
